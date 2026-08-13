@@ -167,14 +167,21 @@ If you have any questions regarding this Privacy Policy, you may contact us:
 </p>
 
 <p>
-<strong>Developer:</strong> SouthSmart Technologies<br>
+<strong>Developer:</strong> SouthSmart Technologies Private Limited<br>
 <strong>Application:</strong> Easy Billing<br>
 <strong>Email:</strong>
 <a href="mailto:info@southsmart.in">info@southsmart.in</a>
 </p>
 
 <div class="footer">
-© 2026 SouthSmart Technologies. All Rights Reserved.
+<p>
+<strong>Easy Billing is a product of SouthSmart Technologies Private Limited.</strong><br>
+Easy Billing is an offline billing application designed for small businesses.
+</p>
+<p>
+Contact: <a href="mailto:info@southsmart.in">info@southsmart.in</a><br>
+© 2026 SouthSmart Technologies Private Limited. All Rights Reserved.
+</p>
 </div>
 
 </div>
